@@ -1,0 +1,15 @@
+{
+  "segments": ["model", "session", "week", "ctx", "git", "agents", "bare", "monitor"],
+  "bar_width": 5,
+  "glyphs": { "fill": "▬", "track": "▭" },
+  "thresholds": { "warn": 50, "critical": 80 },
+  "labels": { "session": "Session", "week": "Week", "ctx": "Ctx", "agents": "agents" },
+  "separator": "|",
+  "theme": "auto",
+  "palette": {},
+  "layout": "auto",
+  "monitor": false,
+  "agents": true,
+  "git_dirty": false,
+  "compact_width": 100
+}
